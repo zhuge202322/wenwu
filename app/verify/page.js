@@ -1,12 +1,12 @@
 "use client";
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
 import { Search, AlertCircle, Maximize2 } from 'lucide-react';
 import { useSearchParams } from 'next/navigation';
 import NavBar from '../components/NavBar';
 import Footer from '../components/Footer';
 
-export default function VerifyPage() {
+function VerifyContent() {
   const searchParams = useSearchParams();
   const initialId = searchParams.get('id');
   
@@ -157,5 +157,13 @@ export default function VerifyPage() {
       {/* Footer */}
       <Footer />
     </div>
+  );
+}
+
+export default function VerifyPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-[#F9F8F4] flex items-center justify-center">Loading...</div>}>
+      <VerifyContent />
+    </Suspense>
   );
 }
