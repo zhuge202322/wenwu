@@ -1,0 +1,10 @@
+Title: 示例鉴定证书产品
+Category: 鉴定证书
+Period: 现代
+Image: https://images.unsplash.com/photo-1629196914375-f7e48f477b6d?q=80&w=800&auto=format&fit=crop
+Description:
+这是示例鉴定证书产品。只有输入编号 CERT001 才能查看。
+此产品经过严格鉴定，确认为真品。
+证书编号：CERT001
+鉴定日期：2026年1月1日
+鉴定专家：张三
